@@ -26,7 +26,7 @@ const GROOMSMEN_BRIDESMAIDS = [
   ['Katrina Ruth Sonaco-Antig', 'Alejandro Luis Sia'],
   ['Kerima Ruth Sonaco', 'Ryan Christopher Abis'],
   ['Katrina Abenojar', 'Elijah Bryce Mojares'],
-  ['Melissa Anne Regala', 'Joaquin Nicolas Mercado'],
+  ['Melissa Anne Regala', 'Joaquin Nicholas Mercado'],
   ['Angela Bettina Mercado', 'Jaime Magsaysay'],
   ['Rochelle Ann Siy', 'Adrian Reyes'],
   ['', 'Julian Bagatsing']
